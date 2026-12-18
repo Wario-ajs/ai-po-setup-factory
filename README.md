@@ -137,6 +137,8 @@ Copie `dist/ai-saas-template/` para uma pasta nova, abra o Claude Code nela e di
 
 Detalhes de manutenção em [MANUTENCAO.md](MANUTENCAO.md).
 
+Documentação completa (guias dos setups, Linear, Discovery e contexto): [docs/](docs/README.md).
+
 ## Créditos
 
 Algumas skills e subagentes foram reescritos em português, de forma resumida, a partir de projetos de código aberto sob licença MIT:
