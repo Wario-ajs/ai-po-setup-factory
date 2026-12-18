@@ -1,7 +1,7 @@
 # Contexto — Setups de projeto com IA (SOURCE / ARTEFATO)
 
 > Documento para continuar o trabalho em qualquer conversa nova. Cole no início do chat ou como instrução de um Projeto do Claude.
-> Atualizado em 18/12/2026 · software **v5.7** · jogos **v1.0**.
+> Atualizado em 18/12/2026 · software **v5.8** · jogos **v1.0**.
 
 ## 1. Quem e o quê
 - A autora está se especializando em **IA aplicada para P.O. e P.M.** e desenvolvendo produtos com **vibe coding**: SaaS, automações, produtos digitais e jogos.
@@ -97,6 +97,7 @@
 | 17/12 | v5.1–5.2 | nome `ai-po-setup-factory`; 5 skills de front-end; regras de economia de design e `equipar.py medir` |
 | 18/12 | v5.3–5.5 | cockpit: painel local, overlay + barra de status, extensão do VS Code |
 | 18/12 | v5.6–5.7 | aba Produto com histórico de datas e hipótese por fatia; cores por agente; publicação no GitHub com MIT |
+| 18/12 | v5.8 | Linear opcional no Discovery; cards em `.md` (`discovery-gemini/`), Gemini devolve o card completo; `/startup discovery` aceita a pasta do projeto e a arquiva |
 
 ## 8. Arquivos nesta pasta
 | Item | O que é |

@@ -1,5 +1,8 @@
 # 19 · Discovery de SaaS — Templates de issue
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > Os 9 templates de issue do time **SaaS Discovery**. Cada issue é uma pergunta com prazo, uma saída escrita e um destino na Ficha.
 > **Processo:** [17 · Discovery SaaS — Processo no Linear](<LINK-LINEAR-SAAS-DISC-PROCESSO>) · **Setup:** [18 · Discovery SaaS — Setup do Linear](<LINK-LINEAR-SAAS-DISC-SETUP>) · **Projeto:** [20 · Discovery SaaS — Template de projeto e Ficha da Hipótese](<LINK-LINEAR-SAAS-DISC-PROJETO>)
 
@@ -148,6 +151,8 @@ Seção C · [ ] atualizada
 > **Atenção:** Confira preços e features **na página oficial** (label `fonte:site-oficial`).
 
 ### Template 3 · Features e escopo do MVP
+
+> **v5.7:** além do MVP, entregue as **primeiras fatias** (2 a 4) da seção D da Ficha: o que o usuário consegue fazer, o que testa da hipótese e o sinal esperado.
 
 | Propriedade | Valor |
 |---|---|

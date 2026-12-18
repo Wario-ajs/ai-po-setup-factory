@@ -1,5 +1,8 @@
 # 10 · Discovery de Games — Setup do Linear
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > Passo a passo para criar o time **Games Discovery**, com statuses, labels, templates e views. Faça uma vez.
 > **Processo:** [09 · Discovery — Processo no Linear](<LINK-LINEAR-DISC-PROCESSO>) · **Issues:** [11 · Discovery — Templates de issue](<LINK-LINEAR-DISC-ISSUES>) · **Projeto:** [12 · Discovery — Template de projeto e Ficha de Início](<LINK-LINEAR-DISC-PROJETO>)
 

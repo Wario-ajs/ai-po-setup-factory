@@ -1,6 +1,6 @@
 # Documentação dos setups, Linear e Discovery
 
-> Software **v5.7** (`ai-po-setup-factory`) · jogos **v1.0** (`ai-game-factory`). Os antigos *frameworks* agora se chamam **setups**; nomes de pastas e arquivos continuam como estavam.
+> Software **v5.8** (`ai-po-setup-factory`) · jogos **v1.0** (`ai-game-factory`). Os antigos *frameworks* agora se chamam **setups**; nomes de pastas e arquivos continuam como estavam.
 
 **Vai rodar o primeiro SaaS?** Nesta ordem: [03 · Guia do setup SaaS](02-guias-frameworks/03-ai-saas-template-guia-avancado.md) (seções 0 e 2) → [ai-saas-template no GitHub](https://github.com/Wario-ajs/ai-saas-template) (Use this template) → `/startup` no Claude Code → `/cockpit` para acompanhar. Os prints do cockpit estão no [README da factory](../README.md#cockpit).
 
@@ -17,6 +17,7 @@
 | `05-discovery-games/` | 09 a 12 · Discovery de Games (GDS) |
 | `06-discovery-saas/` | 17 a 20 · Discovery de SaaS (SDS); a Ficha alimenta a Hipótese de negócio |
 | `07-discovery-gemini/` | 21 fluxo com Gemini · 22 e 23 contextos do Gemini |
+| `discovery-gemini/` | **Cópias prontas para o Gemini** (comum + saas ou games); instruções no LEIA-ME da pasta |
 
 **No GitHub (conta Wario-ajs, públicos, MIT):** [ai-po-setup-factory](https://github.com/Wario-ajs/ai-po-setup-factory) · [ai-saas-template](https://github.com/Wario-ajs/ai-saas-template).
 

@@ -1,5 +1,8 @@
 # 20 · Discovery de SaaS — Template de projeto e Ficha da Hipótese
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > O template de projeto `SaaS Discovery · Hipótese` e a **Ficha da Hipótese**: o documento que reúne tudo o que o startup do `ai-saas-template` precisa.
 > **Processo:** [17 · Discovery SaaS — Processo no Linear](<LINK-LINEAR-SAAS-DISC-PROCESSO>) · **Setup:** [18 · Discovery SaaS — Setup do Linear](<LINK-LINEAR-SAAS-DISC-SETUP>) · **Issues:** [19 · Discovery SaaS — Templates de issue](<LINK-LINEAR-SAAS-DISC-ISSUES>) · **Depois do Go:** [16 · SaaS — Template de projeto](<LINK-LINEAR-SAAS-PROJETO>)
 
@@ -86,6 +89,7 @@ Versão: rascunho · Data: · Dono: · Decisor:
 | SDS-n | | |
 
 ## A. Identidade   (vem do projeto)
+> Hipótese no formato: Acreditamos que [quem] tem [problema] e vai [comportamento] se oferecermos [solução]. Saberemos que é verdade quando [métrica, limite e prazo].
 - Nome provisório:
 - Nome do repositório (`saas-<slug>`):
 - Hipótese em 1 frase:
@@ -114,6 +118,11 @@ Versão: rascunho · Data: · Dono: · Decisor:
 - **Fora do escopo** (até 5):
 - **Regras inegociáveis** (até 3):
 
+### Primeiras fatias (o menor caminho até o valor, 2 a 4)
+| Fatia | O que o usuário consegue fazer | O que testa da hipótese | Sinal esperado |
+|---|---|---|---|
+| 1 |  |  |  |
+
 ## E. Requisitos candidatos   (issue 4)
 | Código | Requisito (o sistema deve...) | Critério de aceite | Feature |
 |---|---|---|---|
@@ -127,6 +136,7 @@ Versão: rascunho · Data: · Dono: · Decisor:
 - Provedor de cobrança:
 - Custo mensal estimado e margem:
 - Métrica de sucesso (como saberemos que deu certo):
+> A métrica de sucesso leva número, limite e prazo (ex.: faltas caem de 20% para 10% em 30 dias).
 
 ## G. Técnico, dados e integrações   (issue 6)
 - Stack:
@@ -192,6 +202,8 @@ Sem terminal, responda assim:
 | B (personas e jornada) | `00-produto/personas-e-jornadas.md` |
 | C (mercado) | `00-produto/visao-e-escopo.md` (contexto) |
 | D (features) | `00-produto/visao-e-escopo.md` e `requisitos.md` |
+| D (primeiras fatias) | `BACKLOG.md` (tarefas por fatia) e `FATIAS.md` (`backlog.py fatia N --testa --sinal`) |
+| A (hipótese) | `00-produto/visao-e-escopo.md`, seção **Hipótese de negócio** (topo do cockpit) |
 | E (requisitos candidatos) | `00-produto/requisitos.md` (IDs `RF-nn` e `RNF-nn` novos) |
 | F (planos) | `00-produto/planos-e-precos.md` |
 | G (dados, papéis) | `04-qualidade/seguranca-e-lgpd.md`, `02-tecnico/autenticacao-e-permissoes.md` |

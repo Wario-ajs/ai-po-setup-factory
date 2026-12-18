@@ -1,5 +1,8 @@
 # 12 · Discovery de Games — Template de projeto e Ficha de Início
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > Template do projeto de Discovery e a **Ficha de Início do jogo**: o formulário que reúne todas as informações necessárias para começar o desenvolvimento e responder ao startup do `ai-game-framework`.
 > **Processo:** [09 · Discovery — Processo no Linear](<LINK-LINEAR-DISC-PROCESSO>) · **Setup:** [10 · Discovery — Setup do Linear](<LINK-LINEAR-DISC-SETUP>) · **Issues:** [11 · Discovery — Templates de issue](<LINK-LINEAR-DISC-ISSUES>) · **Template de jogos:** [04 · ai-game-framework — Guia de uso](<LINK-LINEAR-GAME>)
 

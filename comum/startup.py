@@ -249,6 +249,16 @@ def cmd_aplicar(cfg, a):
     # 6b) Ficha do Discovery (histórico; a fonte de verdade passa a ser o SOURCE)
     if a.ficha:
         candidatos = [a.ficha, os.path.join(os.getcwd(), a.ficha), p(a.ficha), os.path.join(bkp, a.ficha)]
+        pasta = next((c for c in candidatos if os.path.isfile(os.path.join(c, "ficha.md"))), None)
+        if pasta:
+            arquivo_morto = os.path.join(logs, "discovery", "arquivo")
+            shutil.copytree(pasta, arquivo_morto, dirs_exist_ok=True)
+            absoluta = os.path.abspath(pasta)
+            # só apaga pasta chamada discovery* e dentro do projeto
+            if absoluta.startswith(os.path.abspath(RAIZ) + os.sep) and os.path.basename(absoluta).lower().startswith("discovery"):
+                shutil.rmtree(absoluta)
+            print(f"Pasta de discovery arquivada em ARTEFATO/_logs/discovery/arquivo/")
+            candidatos = [os.path.join(arquivo_morto, "ficha.md")]
         origem = next((c for c in candidatos if os.path.isfile(c)), None)
         if origem:
             dd = os.path.join(logs, "discovery")
@@ -487,7 +497,17 @@ def relatorio_ficha(cfg, r, nome, markdown=False):
     return "\n".join(L)
 
 
+def ficha_da_pasta(caminho):
+    """Aceita a pasta de discovery: devolve a ficha.md dentro dela (ou o próprio caminho, se for arquivo)."""
+    return os.path.join(caminho, "ficha.md") if os.path.isdir(caminho) else caminho
+
+
 def cmd_ficha(cfg, a):
+    if os.path.isdir(a.arquivo):
+        cards = os.path.join(a.arquivo, "cards")
+        nomes = sorted(f for f in os.listdir(cards) if f.endswith(".md")) if os.path.isdir(cards) else []
+        print(f"PASTA DE DISCOVERY: {len(nomes)} card(s) de referência" + (": " + ", ".join(nomes) if nomes else ""))
+        a.arquivo = ficha_da_pasta(a.arquivo)
     if not os.path.exists(a.arquivo):
         print("ERRO: arquivo não encontrado:", a.arquivo)
         return 1

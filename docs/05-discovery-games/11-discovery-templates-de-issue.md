@@ -1,5 +1,8 @@
 # 11 · Discovery de Games — Templates de issue
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > 14 templates de issue para o time **Games Discovery**, mais o padrão de títulos. Cada template é uma pergunta com prazo, uma saída escrita e um destino na Ficha de Início.
 > **Processo:** [09 · Discovery — Processo no Linear](<LINK-LINEAR-DISC-PROCESSO>) · **Setup:** [10 · Discovery — Setup do Linear](<LINK-LINEAR-DISC-SETUP>) · **Projeto:** [12 · Discovery — Template de projeto e Ficha de Início](<LINK-LINEAR-DISC-PROJETO>)
 

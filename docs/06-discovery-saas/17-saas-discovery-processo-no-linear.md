@@ -1,5 +1,8 @@
 # 17 · Discovery de SaaS — Processo no Linear
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > Como transformar uma **hipótese** (um pré-produto) em uma decisão (Go ou No-Go) e em uma **Ficha da Hipótese** pronta para o startup do `ai-saas-template`.
 > **Índice:** [00 · Templates de IA — Índice](<LINK-LINEAR-INDICE>) · **Setup:** [18 · Discovery SaaS — Setup do Linear](<LINK-LINEAR-SAAS-DISC-SETUP>) · **Issues:** [19 · Discovery SaaS — Templates de issue](<LINK-LINEAR-SAAS-DISC-ISSUES>) · **Projeto:** [20 · Discovery SaaS — Template de projeto e Ficha da Hipótese](<LINK-LINEAR-SAAS-DISC-PROJETO>) · **Depois do Go:** [13 · SaaS — Processo no Linear](<LINK-LINEAR-SAAS-PROCESSO>) · **Fluxo com o Gemini:** [21 · Discovery com Gemini — Fluxo completo](<LINK-LINEAR-DISC-GEMINI>)
 

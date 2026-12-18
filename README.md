@@ -2,7 +2,7 @@
 
 > Um sistema para levar uma **hipótese de negócio** a um produto testável com agentes de IA, operado por **uma pessoa** e com atenção ao gasto de tokens.
 
-**Estado:** setup de SaaS na versão 5.7, em fase de teste. Ainda não há resultado de produto real para reportar.
+**Estado:** setup de SaaS na versão 5.8, em fase de teste. Ainda não há resultado de produto real para reportar.
 
 ## O problema
 
@@ -18,7 +18,7 @@ Quem trabalha sozinho e precisa fazer os papéis de P.O., P.M. e desenvolvimento
 
 | Etapa | Pergunta de produto | Como o setup responde | Situação |
 |---|---|---|---|
-| Discovery | Que problema, de quem, e qual é a hipótese? | Ficha da Hipótese; sem ela, `brainstorming` | disponível |
+| Discovery | Que problema, de quem, e qual é a hipótese? | Cards em `.md` com um parceiro de pesquisa (Gemini) e Ficha da Hipótese, em `docs/discovery-gemini/`; sem Discovery, `brainstorming` | disponível |
 | Definição | Qual o mínimo que entrega valor? Como medir? | `SOURCE/` como fonte de verdade, requisitos com ID | disponível |
 | Entrega | O que vem agora? | Backlog, fatias e priorização | disponível (SaaS) |
 | Medição | O que o uso mostra? | Eventos e pacote de passagem (`medir-uso`) | disponível (SaaS) |

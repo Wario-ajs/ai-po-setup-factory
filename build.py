@@ -18,7 +18,7 @@ import zipfile
 F = os.path.dirname(os.path.abspath(__file__))
 NIVEIS = ["SIMPLES", "MEDIO", "COMPLEXO"]
 ROT = {"SIMPLES": "🟢 SIMPLES", "MEDIO": "🟡 MÉDIO", "COMPLEXO": "🔴 COMPLEXO"}
-VERSAO = "5.7"
+VERSAO = "5.8"
 DATA_FIXA = (2026, 1, 1, 0, 0, 0)
 
 
@@ -245,6 +245,12 @@ def startup_ficha_md(cfg):
 ## 1. Receber
 1. Arquivo `.md` no disco: use o caminho. Colada no chat: grave em `ficha-discovery.md` na raiz **só depois** de dizer ao usuário que vai gravar (é o único arquivo criado antes do diagnóstico) ou peça o arquivo.
 2. Ficha em Google Docs: peça o download em Markdown (Arquivo → Fazer download → Markdown).
+
+## 1.1 Pasta de discovery (recomendado)
+Em vez de um arquivo, o usuário pode entregar a **pasta** (`/startup discovery`), com `ficha.md` e `cards/*.md`.
+- `python tools/startup.py ficha discovery` lista os cards e analisa a `ficha.md`.
+- Os cards são **referência** para o pré-preenchimento: leia só o card ligado à seção que está preenchendo (problema, features, requisitos, técnico, riscos). A Ficha vale sobre o card em caso de conflito.
+- Rode `aplicar` com `--ficha discovery`: a pasta inteira é arquivada em `ARTEFATO/_logs/discovery/arquivo/`. Depois do startup ela não é relida.
 
 ## 2. Analisar (sem ler a Ficha inteira duas vezes)
 Rode `python tools/startup.py ficha <arquivo>`. A saída traz: respostas do formulário já mapeadas, pontuação e nível pela Ficha, **BLOQUEIOS**, **PENDÊNCIAS**, campos ❔ por seção e o mapa Ficha → SOURCE.
@@ -695,7 +701,7 @@ CMD_STARTUP = """---
 description: Inicia o modo Startup building (cria o projeto a partir do template)
 ---
 Leia `STARTUP.md` e execute o modo **Startup building** a partir da seção 0, seguindo o fluxo da seção 1.
-Se o argumento for (ou citar) um arquivo de Ficha do Discovery, leia também `STARTUP-FICHA.md` e comece por `python tools/startup.py ficha <arquivo>`.
+Se o argumento for (ou citar) um arquivo de Ficha ou uma pasta de discovery, leia também `STARTUP-FICHA.md` e comece por `python tools/startup.py ficha <arquivo>`.
 Informações já dadas pelo usuário (se houver): $ARGUMENTS
 """
 

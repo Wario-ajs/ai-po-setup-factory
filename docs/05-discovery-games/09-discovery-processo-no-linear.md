@@ -1,5 +1,8 @@
 # 09 · Discovery de Games — Processo no Linear
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > Como transformar uma ideia de jogo em uma decisão (Go ou No-Go) e em uma **Ficha de Início** pronta para o template, antes de gastar tempo de desenvolvimento.
 > **Índice:** [00 · Templates de IA — Índice](<LINK-LINEAR-INDICE>) · **Setup:** [10 · Discovery — Setup do Linear](<LINK-LINEAR-DISC-SETUP>) · **Issues:** [11 · Discovery — Templates de issue](<LINK-LINEAR-DISC-ISSUES>) · **Projeto:** [12 · Discovery — Template de projeto e Ficha de Início](<LINK-LINEAR-DISC-PROJETO>) · **Depois do Go:** [05 · Games — Processo no Linear](<LINK-LINEAR-PROCESSO>)
 
@@ -215,7 +218,7 @@ O **Gemini** é a ferramenta principal de pesquisa e de ideação do Discovery. 
 
 **Conta e privacidade:** use a conta definida pelo time (de preferência a de trabalho) e revise as configurações de atividade e privacidade dela antes de colar dados. Nunca cole dado pessoal de entrevistados ou jogadores; use rótulos (Pessoa 1, Pessoa 2).
 
-O agente de código (Claude Code, Cowork ou outro) entra só no **handoff**, para rodar o startup do framework.
+O agente de código (Claude Code, Cowork ou outro) entra só no **handoff**, para rodar o startup do setup.
 
 ## 13. Rituais
 

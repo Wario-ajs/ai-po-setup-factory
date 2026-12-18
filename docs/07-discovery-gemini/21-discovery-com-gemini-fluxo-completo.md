@@ -1,10 +1,13 @@
 # 21 · Discovery com Gemini — Fluxo completo (Games e SaaS)
 
+> **Linear opcional.** O Discovery pode ser feito só com arquivos: os cards em `.md` (pasta `discovery-gemini/<tipo>/cards/`) e a Ficha, guardados numa pasta `discovery-<nome>/` por projeto. O que este documento diz sobre status, labels, milestones e issues vale **só se** você usar o Linear; as regras de evidência, as fases, o timebox e o Gate valem nos dois casos.
+
+
 > Como uma ideia de jogo ou uma hipótese de SaaS vira um projeto pronto para o startup do setup, usando o **Linear** para gestão, o **Gemini** para pesquisa e a **Ficha** para consolidar as decisões.
 > **Games:** [09 · Discovery — Processo](<LINK-LINEAR-DISC-PROCESSO>) · [10 · Setup](<LINK-LINEAR-DISC-SETUP>) · [11 · Templates de issue](<LINK-LINEAR-DISC-ISSUES>) · [12 · Template de projeto](<LINK-LINEAR-DISC-PROJETO>)
 > **SaaS:** [17 · Discovery SaaS — Processo](<LINK-LINEAR-SAAS-DISC-PROCESSO>) · [18 · Setup](<LINK-LINEAR-SAAS-DISC-SETUP>) · [19 · Templates de issue](<LINK-LINEAR-SAAS-DISC-ISSUES>) · [20 · Template de projeto](<LINK-LINEAR-SAAS-DISC-PROJETO>)
 > **Contextos do Gemini:** `22-contexto-gemini-discovery-games.md` · `23-contexto-gemini-discovery-saas.md` · **Índice:** [00 · Templates de IA — Índice](<LINK-LINEAR-INDICE>)
-> **Versão:** revisão 3 · 2026-11-26 (Ficha no Google Docs; histórico na seção 8).
+> **Versão:** revisão 4 · setup de SaaS v5.7 e setup de jogos v1.0 (Ficha no Google Docs; histórico na seção 8).
 
 ## 1. Visão geral
 
@@ -147,6 +150,8 @@ Se a issue depender de alguém decidir (ex.: escolher a engine ou o provedor de 
 | No-Go | Projeto Canceled; notebook arquivado |
 
 ### Etapa 7 · Handoff para o setup
+
+> **SaaS, v5.7:** o startup instala as skills pelo contexto da Ficha, preenche a **Hipótese de negócio**, cria o repositório no GitHub e o `BACKLOG.md` por fatias (use a tabela *Primeiras fatias* da seção D). Acompanhe pelo `/cockpit`. O Linear depois do Go é opcional. Detalhes no doc 03.
 
 1. Congele a Ficha no Google Docs (`Versão 1.0 · data · decisores`), deixe o arquivo somente leitura, mova para `_arquivo/` e baixe em `.md` (Arquivo → Fazer download → Markdown).
 2. Crie o repositório pelo setup (Use this template).
